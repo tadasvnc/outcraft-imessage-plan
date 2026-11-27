@@ -55,7 +55,7 @@ In short: iMessage could get more iPhone shoppers to reply and buy. But it costs
 ## 6. First version and time
 
 - **Suggestion: test first, build after.** Three Blooio lines cost about $1,730 until we decide.
-  1. **Week 1:** check that enough shoppers use iMessage. Sign Blooio, give stores the required notice, and build a small test.
+  1. **Week 1:** check that enough shoppers use iMessage. Sign Blooio and a data agreement, tell stores 10 days ahead that Blooio will handle their data, and build a small test.
   2. **Week 2:** the test starts in three stores: a short, personal question, then the cart link after a reply. We count who buys.
   3. **Week 3:** stop if a line gets blocked or shoppers ask us to stop more than on SMS.
   4. **Week 7:** decide. Go if iMessage wins enough extra carts over SMS to pay for its higher cost. Then build the full version in a week or two.
